@@ -23,3 +23,48 @@ body {
 .e { background: #d6e4f2; grid-area: e; }
 .f { background: #dcd1e1; grid-area: f; }
 
+/*Small screen*/
+
+@media (max-width: 699px) {
+    .layout-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+        "a a"
+        "b b"
+        "c c"
+        "d d"
+        "e e"
+        "f f";
+    }
+}
+
+/*Medium Screen*/
+
+@media (min-width: 700px) and (max-width: 1023px) {
+    .layout-grid {
+        grid-template-columns: 2fr 2fr;
+         grid-template-areas: 
+        "a a"
+        "b b"
+        "c c"
+        "d d"
+        "e e"
+        "f f";
+
+    }
+}
+
+/*Large Screens*/
+@media (min-width: 1024px) {
+    .layout-grid {
+        grid-template-columns: 2fr 1fr 1fr;
+        grid-template-areas: 
+         "a a"
+        "b b"
+        "c c"
+        "d d"
+        "e e"
+        "f f";
+    }
+}
+
