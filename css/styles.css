@@ -6,3 +6,20 @@ body {
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
 }
+
+.layout-grid {
+    display: grid;
+    gap: 12px; 
+    padding: 12px;
+}
+
+.panel { padding: 12px; }
+
+/* Panel colors */
+.a { background: #e6c6c7; grid-area: a; }
+.b { background: #f1dbbf; grid-area: b; }
+.c { background: #f6f7bf; grid-area: c; }
+.d { background: #dae6cc; grid-area: d; }
+.e { background: #d6e4f2; grid-area: e; }
+.f { background: #dcd1e1; grid-area: f; }
+
